@@ -8,7 +8,6 @@
 #include "PaymentAdapterB.h"
 
 int main() {
-
     std::cout << " Платежная система: Внутренняя \n";
     InternalPaymentProcessor internal;
     internal.ProcessPayment(100.0);
